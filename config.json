@@ -1,0 +1,33 @@
+{
+  "num_episodes": 2000,
+  "arm_lengths": [1.0, 1.0],
+  "obstacles": [
+    [1.2, 0.8, 0.3],
+    [0.5, -1.0, 0.25],
+    [-0.8, 0.6, 0.2]
+  ],
+  "continuous_actions": true,
+  "n_actions_per_dim": 11,
+  "success_threshold": 0.8,
+  "save_dir": "models",
+  "log_freq": 100,
+  "save_freq": 500,
+  "render": false,
+  "render_freq": 100,
+  "agent_config": {
+    "lr": 0.001,
+    "gamma": 0.99,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.01,
+    "epsilon_decay": 0.995,
+    "target_update_freq": 1000,
+    "batch_size": 64,
+    "buffer_size": 100000,
+    "model_type": "dueling",
+    "buffer_type": "prioritized",
+    "double_dqn": true,
+    "gradient_clipping": true,
+    "max_grad_norm": 10.0,
+    "seed": 42
+  }
+}
